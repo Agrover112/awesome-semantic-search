@@ -218,6 +218,7 @@ Similarity Analysis of Acoustic Word Embeddings](https://arxiv.org/pdf/2109.1017
 - [AquilaDb](https://github.com/Aquila-Network/AquilaDB)
 - [STripNet](https://github.com/stephenleo/stripnet)
 - [ZhihuAgent](https://github.com/SamuelGong/ZhihuAgent)
+- [Unshut](https://github.com/KyleClouthier/unshut) - Offline semantic search over all of English Wikipedia from one file, on a laptop or phone
 
 ## Datasets
 - [Semantic Text Similarity Dataset Hub](https://github.com/brmson/dataset-sts)
